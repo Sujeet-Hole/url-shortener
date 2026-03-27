@@ -1,0 +1,6 @@
+i make one class 
+user pass url 
+i genrate random code and store that random code in dict with long url 
+then i return i give them short url .
+
+
